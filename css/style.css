@@ -1,0 +1,92 @@
+
+body{
+    font-family: sans-serif;
+    line-height: 1.6;
+   
+}
+img{
+    max-inline-size: 100%;
+    display: block;
+    margin-block-end: 10px;
+    margin-block-start: 10PX;
+}
+
+.two-coloum-layout{
+    display: grid;
+    gap: 50px;
+    margin-block-end: 40px;
+    @media (width >500PX) {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.wrapper{
+     max-inline-size: 1000px;
+     margin-inline: auto;
+}
+    
+
+section{
+    margin-block: 80px;
+}
+.teal-bg{
+    background-color: #087a98;
+    border: #0b4a5a 10px solid;
+    color: #fff;
+    padding: 20px;
+}
+.teal-text{
+    color: #087a98;
+}
+.primary-navigation ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.primary-navigation a{
+    color: #0b4a5a;
+    font-weight: bold;
+    text-decoration: none;
+}
+.primary-navigation a:hover{
+    color:  rgb(38, 201, 38);
+}
+
+a{
+    color: rgb(38, 201, 38);
+}
+a:hover,:focus-visible{
+    color: green;
+}
+.climber-bg{
+    padding: 24px;
+    color: white;
+    border: #0b4a5a 10px solid;
+    background-image: url("../images/simple-steps.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+h1{
+    
+    text-align: center;
+    
+    line-height: 1.1;
+    @media (width>500PX) {
+        font-size: 7.5rem;
+    }
+}
+h2{
+    color: #cb721c;
+}
+footer{
+   text-align: center;
+}
